@@ -1,0 +1,7 @@
+{
+  "name": "Landcros Connect Insight - Image Editor",
+  "description": "Ferramenta de catálogo de peças com comandos de manipular imagem: aumentar, diminuir, rotacionar e deslocar.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
